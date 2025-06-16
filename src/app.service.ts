@@ -49,7 +49,7 @@ export class AppService {
           symbol,
         } = tokens[index];
         const provider = new ethers.providers.JsonRpcProvider(rpcScan);
-        const batchSize = 2000;
+        const batchSize = 20;
         const lastBlock = await provider.getBlockNumber();
         const fromBlock = lastScannedBlock + 1;
         const toBlock =
